@@ -27,7 +27,7 @@ def gentoc(filename):
     
     
 def sanitize(name):
-    return name.replace(' ', '-').replace('(','').replace(')','').replace('=','').lower()
+    return name.replace(' ', '-').replace('(','').replace(')','').replace('=','').replace(':','').lower()
     
 
 if __name__=='__main__':
