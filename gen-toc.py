@@ -25,6 +25,10 @@ def gentoc(filename):
             
     return toc
     
+    
+def sanitize(name):
+    return name.replace(' ', '-').replace('(','').replace(')','').replace('=','').lower()
+    
 
 if __name__=='__main__':
     if len(sys.argv)<2:
@@ -36,4 +40,4 @@ if __name__=='__main__':
     
     print '## Table of contents'
     for name, lvl in toc:
-        print '  '*lvl+'* %s' % name
+        print '%s* [%s](#%s)' % ('  '*lvl, name, sanitize(name))
