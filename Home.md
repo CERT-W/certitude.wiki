@@ -13,4 +13,15 @@ Though CERTitude can be run from a Linux host, it is **only fully supported on W
 
 
 ## Roadmap
-_TODO_
+### Short term
+* Address current "bug" issues
+* Add new collect modules
+
+### Medium term
+* Support for Yara Rules scan
+* Address current "enhancement" issues
+
+### Long term
+* Refactor code
+* Support for Unix targets
+* Interface with LAPS?
